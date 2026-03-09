@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legarot Shop</title>
+<style>
+  body { margin:0; font-family:Arial,sans-serif; background:#f0f0f5; color:#333;}
+  header { background:#ff6f61; padding:20px; display:flex; align-items:center; justify-content:space-between; box-shadow:0 4px 6px rgba(0,0,0,0.2);}
+  header img { height:80px;}
+  nav a { margin:0 15px; text-decoration:none; color:white; font-weight:bold;}
+  nav a:hover { color:#ffd700;}
+  main { padding:40px 20px; max-width:1200px; margin:auto; text-align:center;}
+  .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; margin-top:40px;}
+  .product { background:white; padding:20px; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1);}
+  .product img { max-width:100%; border-radius:10px;}
+  .product button { margin-top:15px; padding:10px 20px; border:none; background:#ff6f61; color:white; font-weight:bold; border-radius:10px; cursor:pointer;}
+  .product button:hover { background:#ff3b2e;}
+  .faq { margin-top:60px; background:#fff; padding:20px; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.1);}
+  .faq h2 { margin-bottom:20px;}
+  .faq-item { margin-bottom:15px;}
+  .faq-item h3 { cursor:pointer; margin:0; padding:10px; background:#ff6f61; color:white; border-radius:10px;}
+  .faq-item p { margin:0; padding:10px; display:none; background:#fff0f0; border-radius:10px;}
+  footer { margin-top:50px; padding:20px; text-align:center; background:#ff6f61; color:white;}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="https://via.placeholder.com/200x80.png?text=LEGAROT+Logo" alt="Legarot Logo">
+  <nav>
+    <a href="#products">Produits</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Bienvenue sur le Legarot Shop !</h1>
+  <p>Découvrez nos produits délicieux et amusants !</p>
+
+  <section class="products" id="products">
+    <div class="product">
+      <h3>Strawberries Legarot</h3>
+      <img src="https://via.placeholder.com/200x150?text=Strawberries+Legarot" alt="Strawberries Legarot">
+      <button onclick="alert('Bientôt disponible en magasin !')">Commander</button>
+    </div>
+    <div class="product">
+      <h3>Pyramid Legarot</h3>
+      <img src="https://via.placeholder.com/200x150?text=Pyramid+Legarot" alt="Pyramid Legarot">
+      <button onclick="alert('Bientôt disponible en magasin !')">Commander</button>
+    </div>
+    <div class="product">
+      <h3>Pizza Legarot</h3>
+      <img src="https://via.placeholder.com/200x150?text=Pizza+Legarot" alt="Pizza Legarot">
+      <button onclick="alert('Bientôt disponible en magasin !')">Commander</button>
+    </div>
+    <div class="product">
+      <h3>Pasta LegaRot</h3>
+      <img src="https://via.placeholder.com/200x150?text=Pasta+LegaRot" alt="Pasta LegaRot">
+      <button onclick="alert('Bientôt disponible en magasin !')">Commander</button>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2>FAQ</h2>
+    <div class="faq-item">
+      <h3>Quand les produits seront-ils disponibles ?</h3>
+      <p>Ils seront bientôt disponibles en magasin ! Restez connectés.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Puis-je précommander en ligne ?</h3>
+      <p>Pour l'instant, ce n'est pas possible, mais nous travaillons dessus !</p>
+    </div>
+    <div class="faq-item">
+      <h3>Où se trouve votre magasin ?</h3>
+      <p>Notre boutique est virtuelle pour le moment, mais les produits arriveront bientôt en magasin !</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  &copy; 2026 Legarot Shop
+</footer>
+
+<script>
+const items = document.querySelectorAll('.faq-item h3');
+items.forEach(item => {
+  item.addEventListener('click', () => {
+    const p = item.nextElementSibling;
+    p.style.display = p.style.display === 'block' ? 'none' : 'block';
+  });
+});
+</script>
+
+</body>
+</html>
